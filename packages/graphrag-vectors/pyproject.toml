@@ -37,7 +37,7 @@ dependencies = [
     "graphrag-common==3.3.0",
     "lancedb~=0.41.0",
     "numpy~=2.4",
-    "pyarrow~=26.0",
+    "pyarrow>=26,<28",
     "pydantic~=2.14",
 ]
 
